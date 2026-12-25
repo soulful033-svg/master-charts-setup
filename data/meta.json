@@ -9226,6 +9226,9 @@
 "shares": 200000,
 "ts": "2026-12-12"
 },
+"ELDECOHOUS": {
+"tried": "2026-12-25"
+},
 "ELDEHSG": {
 "industry": "Real Estate Services",
 "mcap": 7564035072,
@@ -23673,6 +23676,14 @@
 "shares": 164592807,
 "ts": "2026-12-11"
 },
+"PERVASIVE": {
+"industry": "Farm Products",
+"mcap": 29974679552,
+"name": "Pervasive Commodities Limited",
+"sector": "Consumer Defensive",
+"shares": 900952200,
+"ts": "2026-12-25"
+},
 "PESB": {
 "industry": "Capital Markets",
 "mcap": 5677702656,
@@ -26356,6 +26367,14 @@
 "sector": null,
 "shares": 4230270,
 "ts": "2026-12-12"
+},
+"RIYAASAT": {
+"industry": "Apparel Manufacturing",
+"mcap": 1202307072,
+"name": "Riyaasat Lifestyle Limited",
+"sector": "Consumer Cyclical",
+"shares": 10744478,
+"ts": "2026-12-25"
 },
 "RKDL": {
 "industry": "Beverages - Wineries & Distilleries",
@@ -33010,6 +33029,14 @@
 "shares": 17892814,
 "ts": "2026-12-12"
 },
+"TRANSCHEM": {
+"industry": "Asset Management",
+"mcap": 4973724160,
+"name": "Transchem Limited",
+"sector": "Financial Services",
+"shares": 12240000,
+"ts": "2026-12-25"
+},
 "TRANSCOR": {
 "industry": "Capital Markets",
 "mcap": 696939200,
@@ -35303,6 +35330,14 @@
 "sector": "Basic Materials",
 "shares": 32982619,
 "ts": "2026-12-11"
+},
+"VRCL": {
+"industry": "Packaged Foods",
+"mcap": 1268879104,
+"name": "VISHWAS REFOILS & CONSUMER LIM",
+"sector": "Consumer Defensive",
+"shares": 9549060,
+"ts": "2026-12-25"
 },
 "VRLLOG": {
 "industry": "Trucking",
