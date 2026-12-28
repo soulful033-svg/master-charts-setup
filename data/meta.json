@@ -2119,6 +2119,15 @@
 "ANILLTD": {
 "tried": "2026-12-12"
 },
+"ANJALILAB": {
+"industry": "Specialty Industrial Machinery",
+"mcap": null,
+"name": null,
+"nse_shares": 167161410,
+"sector": "Industrials",
+"shares": null,
+"ts": "2026-12-28"
+},
 "ANJANI": {
 "industry": "Textile Manufacturing",
 "mcap": 387924992,
@@ -4622,6 +4631,9 @@
 "shares": 101259600,
 "ts": "2026-12-12"
 },
+"BGLOBAL": {
+"nse_shares": 15843110
+},
 "BGRENERGY": {
 "industry": "Engineering & Construction",
 "mcap": 23351480320,
@@ -5697,6 +5709,10 @@
 "shares": 23612932,
 "ts": "2026-12-11"
 },
+"CAMLIN-RE1": {
+"nse_shares": 33751853,
+"tried": "2026-12-28"
+},
 "CAMLINFINE": {
 "industry": "Specialty Chemicals",
 "mcap": 14436150272,
@@ -6153,6 +6169,7 @@
 "industry": "Waste Management",
 "mcap": 197096208,
 "name": "Cerebra Integrated Technologies Limited",
+"nse_shares": 111986482,
 "sector": "Industrials",
 "shares": 111986482,
 "ts": "2026-12-12"
@@ -6624,6 +6641,7 @@
 "industry": "Electrical Equipment & Parts",
 "mcap": 30452168,
 "name": "CMI Limited",
+"nse_shares": 16027457,
 "sector": "Industrials",
 "shares": 16027457,
 "ts": "2026-12-12"
@@ -9027,6 +9045,7 @@
 "industry": "Education & Training Services",
 "mcap": 101647744,
 "name": "Educomp Solutions Limited",
+"nse_shares": 122467168,
 "sector": "Consumer Defensive",
 "shares": 122467168,
 "ts": "2026-12-12"
@@ -18007,6 +18026,7 @@
 "industry": "Drug Manufacturers - Specialty & Generic",
 "mcap": 186877632,
 "name": "Lasa Supergenerics Limited",
+"nse_shares": 50101239,
 "sector": "Healthcare",
 "shares": 50101239,
 "ts": "2026-12-12"
@@ -20282,6 +20302,7 @@
 "industry": "Textile Manufacturing",
 "mcap": 386193664,
 "name": "Mittal Life Style Limited",
+"nse_shares": 44400000,
 "sector": "Consumer Cyclical",
 "shares": 443900775,
 "ts": "2026-12-11"
@@ -25486,6 +25507,9 @@
 "shares": 51913344,
 "ts": "2026-12-11"
 },
+"RAJVIR": {
+"nse_shares": 3994860
+},
 "RAKSAN": {
 "industry": "Electrical Equipment & Parts",
 "mcap": 3510091264,
@@ -27928,6 +27952,9 @@
 "shares": 25425000,
 "ts": "2026-12-11"
 },
+"SECL": {
+"nse_shares": 102948350
+},
 "SECMARK": {
 "industry": "Consulting Services",
 "mcap": 1686874496,
@@ -28015,6 +28042,7 @@
 "industry": "Textile Manufacturing",
 "mcap": 668893376,
 "name": "SEL Manufacturing Company Limited",
+"nse_shares": 33134700,
 "sector": "Consumer Cyclical",
 "shares": 33134700,
 "ts": "2026-12-14"
@@ -29563,6 +29591,9 @@
 "sector": "Real Estate",
 "shares": 11000000,
 "ts": "2026-12-12"
+},
+"SKIL": {
+"nse_shares": 216571232
 },
 "SKIPPER": {
 "industry": "Engineering & Construction",
@@ -33879,6 +33910,7 @@
 "industry": "Shell Companies",
 "mcap": 149530032,
 "name": "Univa Foods Limited",
+"nse_shares": 14322800,
 "sector": "Financial Services",
 "shares": 14322800,
 "ts": "2026-12-14"
@@ -35519,6 +35551,7 @@
 "industry": "Auto Manufacturers",
 "mcap": 941558592,
 "name": "Wardwizard Innovations & Mobility Limited",
+"nse_shares": 300817446,
 "sector": "Consumer Cyclical",
 "shares": 300817446,
 "ts": "2026-12-12"
