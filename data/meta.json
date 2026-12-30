@@ -3109,7 +3109,7 @@
 "industry": "Information Technology Services",
 "mcap": 1452830976,
 "name": "Avio Smart Market Stack Limited",
-"nse_shares": 304576740,
+"nse_shares": 410936871,
 "sector": "Technology",
 "shares": 304576740,
 "ts": "2026-12-11"
@@ -16710,6 +16710,15 @@
 "nse_shares": 14699200,
 "tried": "2026-12-12"
 },
+"KBUILD": {
+"industry": "Engineering & Construction",
+"mcap": null,
+"name": null,
+"nse_shares": 39450621,
+"sector": "Industrials",
+"shares": null,
+"ts": "2026-12-30"
+},
 "KCEIL": {
 "industry": null,
 "mcap": 4514322944,
@@ -27927,6 +27936,15 @@
 "shares": 207901312,
 "ts": "2026-12-11"
 },
+"SDE": {
+"industry": "Aerospace & Defense",
+"mcap": null,
+"name": null,
+"nse_shares": 2207203452,
+"sector": "Industrials",
+"shares": null,
+"ts": "2026-12-30"
+},
 "SDREAMS": {
 "nse_shares": 18722386,
 "tried": "2026-12-12"
@@ -31230,6 +31248,15 @@
 "shares": 137179346,
 "ts": "2026-12-11"
 },
+"SUPREET": {
+"industry": "Specialty Chemicals",
+"mcap": null,
+"name": null,
+"nse_shares": 98659844,
+"sector": "Basic Materials",
+"shares": null,
+"ts": "2026-12-30"
+},
 "SUPREME": {
 "industry": "Real Estate - Development",
 "mcap": 1077159040,
@@ -32154,6 +32181,10 @@
 "sector": "Industrials",
 "shares": 75280697,
 "ts": "2026-12-11"
+},
+"TCIEXG": {
+"nse_shares": 38444165,
+"tried": "2026-12-30"
 },
 "TCIEXP": {
 "industry": "Integrated Freight & Logistics",
